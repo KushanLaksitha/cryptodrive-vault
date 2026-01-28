@@ -420,6 +420,6 @@ Zero-knowledge encrypted storage demonstration using modern web technologies.
 
 Made with ❤️ for Privacy-Conscious Users
 
-[Documentation](README.md) · [Setup Guide](GOOGLE_SETUP_GUIDE.md) · [Quick Reference](QUICK_REFERENCE.md)
+[Documentation](encrypto-image-project.pdf) · [Setup Guide](README.md) · 
 
 </div>
